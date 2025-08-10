@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>健康部落格｜愛健康小精靈</title>
+  <meta name="description" content="愛健康小精靈健康部落格，專為 40 歲以上、關心健康與養生的您打造，分享健檢報告解讀、疾病預防、飲食運動建議等實用健康資訊。">
+  <style>
+    body {
+      font-family: "Microsoft JhengHei", sans-serif;
+      margin: 0;
+      background-color: #f5f9ff;
+      color: #333;
+      line-height: 1.8;
+    }
+    header {
+      background-color: #3a8dde;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+    }
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    .intro {
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      margin-bottom: 2rem;
+    }
+    .intro h2 {
+      color: #267cc2;
+    }
+    .articles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .article-card {
+      background-color: white;
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+    }
+    .article-card img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    .article-card h3 {
+      margin: 0.8rem 0 0.5rem;
+      font-size: 1.2rem;
+      color: #267cc2;
+    }
+    .article-card p {
+      flex-grow: 1;
+      font-size: 0.95rem;
+      color: #555;
+    }
+    .article-card a {
+      margin-top: 0.8rem;
+      background-color: #3a8dde;
+      color: white;
+      text-decoration: none;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+    }
+    .cta {
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .cta a {
+      background-color: #3a8dde;
+      color: white;
+      padding: 1rem 1.5rem;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #888;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+    /* 浮動 LINE 按鈕 */
+    .line-float-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #06c755;
+      color: white;
+      padding: 0.8rem 1rem;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      z-index: 1000;
+    }
+    .line-float-btn:hover {
+      background-color: #05a94d;
+    }
+    .line-float-btn img {
+      width: 30px;
+      height: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>愛健康小精靈｜健康部落格</h1>
+    <p>分享實用健康知識，讓您與家人更安心</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>關於健康部落格</h2>
+      <p>「愛健康小精靈健康部落格」專為 40 歲以上、關心健康與養生的您打造，提供健檢報告解讀、疾病預防、飲食運動建議等實用資訊，幫助您更懂自己的身體。</p>
+      <p>我們會用簡單易懂的方式，解說常見檢驗數據與保健方法，並搭配 AI 健康助理，讓您隨時獲得專屬健康建議。</p>
+    </section>
+
+    <section>
+      <h2>最新文章</h2>
+      <div class="articles">
+        <div class="article-card">
+          <img src="img/blog1.jpg" alt="健檢報告紅字怎麼看">
+          <h3>健檢報告紅字怎麼看？一次教你搞懂</h3>
+          <p>健檢紅字不用怕！帶你看懂常見數值與健康建議，從容面對檢查結果。</p>
+          <a href="blog/blog-20250810.html">閱讀更多</a>
+        </div>
+        <div class="article-card">
+          <img src="img/blog2.jpg" alt="高血壓飲食建議">
+          <h3>高血壓飲食建議：5 招控制血壓</h3>
+          <p>高血壓不可輕忽，這些飲食習慣可以幫助你穩定血壓、減少風險。</p>
+          <a href="blog-20250815.html">閱讀更多</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta">
+      <a href="https://line.me/R/ti/p/%40782ailfj" target="_blank">📲 立即加入 LINE 小精靈，免費健康諮詢</a>
+    </div>
+   <div style="text-align: center; margin-top: 2rem;">
+      <a href="index.html" style="
+        background-color: #3a8dde;
+        color: white;
+        padding: 0.8rem 1.5rem;
+        text-decoration: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        display: inline-block;
+      ">🔙 返回首頁</a>
+    </div>	
+  </main>
+
+  <a href="https://line.me/R/ti/p/%40782ailfj" target="_blank" class="line-float-btn">
+    <img src="img/line-icon.png" alt="LINE">
+    加入 LINE 小精靈
+  </a>
+
+  <footer>
+    &copy; 2025 愛健康小精靈 Aigenius · 保留所有權利
+  </footer>
+</body>
+</html>
